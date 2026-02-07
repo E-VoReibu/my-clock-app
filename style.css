@@ -1,0 +1,15 @@
+body {
+    background-color: #1a1a1a;   /*暗いグレー*/
+    color: #00ffcc;              /*青緑色のネオンカラー*/
+    display: flex;                 /*中身を整列させる魔法*/
+    justify-content: center;       /*左右の真ん中*/
+    height: 100vh;                 /*上下の真ん中*/
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#clock {
+    font-size: 80px;               /*文字を大きく*/
+    font-weight: bold;
+    text-shadow: 0 0 20px #00ffcc;  /*文字を光らせる*/
+}
